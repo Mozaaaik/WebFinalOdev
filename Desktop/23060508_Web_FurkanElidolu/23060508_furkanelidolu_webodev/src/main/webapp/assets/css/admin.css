@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Admin Panel Styles */
+body {
+    background-color: #f1f5f9;
+    font-family: 'Inter', sans-serif;
+}
+
+#wrapper {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+}
+
+#sidebar {
+    min-width: 260px;
+    max-width: 260px;
+    min-height: 100vh;
+    background-color: #1e293b;
+    color: #fff;
+    transition: all 0.3s;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+
+#sidebar .sidebar-header {
+    padding: 25px 20px;
+    background: #0f172a;
+    border-bottom: 1px solid #334155;
+}
+
+#sidebar ul.components {
+    padding: 20px 0;
+}
+
+#sidebar ul li a {
+    padding: 15px 25px;
+    font-size: 1.05em;
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+#sidebar ul li a:hover, #sidebar ul li.active > a {
+    color: #fff;
+    background: #10b981;
+    border-left: 4px solid #fff;
+}
+
+#sidebar ul li a i {
+    margin-right: 12px;
+    font-size: 1.2em;
+}
+
+#content {
+    width: 100%;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+.card-dashboard {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.card-dashboard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+}
+
+.text-orange { color: #10b981; }
+.bg-orange { background-color: #10b981; color: white; }
+.btn-primary-custom { background-color: #10b981; border-color: #10b981; color: white; font-weight: 500; }
+.btn-primary-custom:hover { background-color: #059669; border-color: #059669; color: white; }
+
+.table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+.table thead th {
+    border-bottom: 2px solid #e2e8f0;
+    color: #475569;
+    font-weight: 600;
+}
